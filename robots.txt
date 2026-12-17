@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://marketifyai.in/meta-ads-agency-in-delhi/sitemap.xml

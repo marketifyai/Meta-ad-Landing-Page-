@@ -1,0 +1,12 @@
+{
+  "name": "marketify-ai-meta-ads-delhi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "High-converting Meta Ads Agency in Delhi landing page for Marketify AI deployed on Vercel.",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}

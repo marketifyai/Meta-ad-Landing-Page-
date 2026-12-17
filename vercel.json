@@ -1,0 +1,76 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/meta-ads-agency-in-delhi",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/meta-ads-agency-in-delhi/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/meta-ads-agency-in-delhi/styles.css",
+      "destination": "/styles.css"
+    },
+    {
+      "source": "/meta-ads-agency-in-delhi/main.js",
+      "destination": "/main.js"
+    },
+    {
+      "source": "/meta-ads-agency-in-delhi/marketify-ai-favicon.png",
+      "destination": "/marketify-ai-favicon.png"
+    },
+    {
+      "source": "/meta-ads-agency-in-delhi/marketify-ai-meta-ads-delhi-og.png",
+      "destination": "/marketify-ai-meta-ads-delhi-og.png"
+    },
+    {
+      "source": "/meta-ads-agency-in-delhi/meta-ads-campaign-strategy-delhi.svg",
+      "destination": "/meta-ads-campaign-strategy-delhi.svg"
+    },
+    {
+      "source": "/meta-ads-agency-in-delhi/privacy-policy.html",
+      "destination": "/privacy-policy.html"
+    },
+    {
+      "source": "/meta-ads-agency-in-delhi/terms-and-conditions.html",
+      "destination": "/terms-and-conditions.html"
+    },
+    {
+      "source": "/meta-ads-agency-in-delhi/sitemap.xml",
+      "destination": "/sitemap.xml"
+    },
+    {
+      "source": "/meta-ads-agency-in-delhi/robots.txt",
+      "destination": "/robots.txt"
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/privacy-policy.html"
+    },
+    {
+      "source": "/terms-and-conditions/",
+      "destination": "/terms-and-conditions.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=()" }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+        { "key": "Cache-Control", "value": "no-store, no-cache, must-revalidate, max-age=0" }
+      ]
+    }
+  ]
+}
